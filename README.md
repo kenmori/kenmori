@@ -2,6 +2,7 @@
 
 Frontend engineer. TypeScript / Next.js / React / Solidity.
 I build and publish npm libraries, and share hands-on learning materials for frontend developers on GitHub.
+I've been following the Monad L1 chain and building on it since testnet.
 Blog: [kenjimorita.jp](https://kenjimorita.jp)
 
 ## Tech Stack
